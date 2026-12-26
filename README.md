@@ -12,8 +12,6 @@ Robotics · Embedded Systems · Cybersecurity
 ![TypeScript](https://img.shields.io/badge/TypeScript-030b06?style=for-the-badge&logo=typescript&logoColor=3dff8b)
 ![Three.js](https://img.shields.io/badge/Three.js-030b06?style=for-the-badge&logo=threedotjs&logoColor=3dff8b)
 
-![Preview of the portfolio](docs/preview.png)
-
 </div>
 
 ---
